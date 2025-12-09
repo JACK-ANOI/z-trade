@@ -1,0 +1,147 @@
+body{
+   background-image: linear-gradient(272deg, #141a28 60%, #104441 100%) !important;
+}
+.parent {
+    text-align: center;
+}
+
+p {
+    color: white;
+}
+p.nitro {
+    font-size: 40px;
+}
+img.electro {
+    width: 25%;
+}
+img.magneto {
+    width: 50%;
+}
+
+
+.child1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+img.rock {
+    width: 100%;
+}
+h2 {
+    color: white;
+}
+h3 {
+    color: white;
+}
+
+h2.loki {
+    text-align: center;
+}
+.row.join {
+    margin-top: 82px;
+    margin-bottom
+: 20px;
+}
+h4 {
+    color: white;
+    text-align: center;
+    font-size: 50px;
+}
+.row.family {
+    margin-bottom: 50px;
+    margin-top: 150px;
+}
+h5 {
+    font-size: 50px;
+    color: white;
+    text-align:center;
+    margin-top:100px;
+}
+h4.hulk {
+    font-size: 50px;
+}
+.row.time {
+    margin-top: 74px;
+}
+video {
+    width: 508px;
+    height: 291px;
+}
+
+
+img.bat {
+    width: 100%;
+}
+h6 {
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+.electro-titan {
+    margin-top: 100px;
+}
+.row.thanos {
+    margin-top: 100px;
+}
+img.ball {
+    
+    float: right;
+}
+p.astro {
+    font-size: 30px;
+}
+.row.japan {
+    width: 1500px;
+    text-align: center;
+    margin-top: 100px;
+}
+.row.doremon {
+    margin-top: 100px;
+}
+p.fire {
+    font-size: 25px;
+    color: lightgreen;
+}
+.row.marvel {
+    margin-top: 150px;
+}
+h6.dc {
+    font-size: 50px;
+}
+img.question {
+    margin-top: 100px;
+}
+.row.thunder {
+    margin-top: 100px;
+}
+img.nvedia {
+    width: 75%;
+}
+.container {
+    text-align: center;
+}
+h1.apple {
+    font-size: 25px;
+    color: green;
+    margin-top: 50px;
+}
+body {
+    margin: 0;
+    font-family: var(--bs-font-sans-serif);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    background-color: darkgreen;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+div#collapseOne {
+    background-color: darkgreen;
+}
+div#collapseTwo {
+    background-color: darkgreen;
+}
+.accordion-body {
+    background-color: darkgreen;
+}
